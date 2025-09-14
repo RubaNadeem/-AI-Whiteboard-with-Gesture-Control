@@ -1,0 +1,10 @@
+ Excited to share my latest project: AI Whiteboard with Gesture Control! 
+I built an interactive AI-powered whiteboard using Python, OpenCV, and MediaPipe, where you can:
+✏️ Draw using just your index finger
+🧹 Erase using ✌️ gesture
+🖐️ Stop drawing with pinky finger
+💾 Save snapshots of your work instantly
+🎨 Select brush sizes and colors via an intuitive toolbar GUI
+
+This project combines computer vision, hand gesture recognition, and real-time drawing, creating a fun and practical tool for presentations, brainstorming, or digital art.
+I’m thrilled with how the project turned out and looking forward to exploring more AI-powered interactive applications.
